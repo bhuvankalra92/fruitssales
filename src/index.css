@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #29664c;
+  --color-on-primary: #c8ffe0;
+  --color-primary-container: #b9f9d6;
+  --color-on-primary-container: #246147;
+  --color-primary-dim: #1b5a40;
+  --color-surface: #d8fff0;
+  --color-on-surface: #00362a;
+  --color-surface-variant: #9decd2;
+  --color-on-surface-variant: #2f6555;
+  --color-surface-container-highest: #9decd2;
+  --color-surface-container-high: #a7f1d9;
+  --color-surface-container: #b2f6df;
+  --color-surface-container-low: #bffee8;
+  --color-surface-container-lowest: #ffffff;
+  --color-outline: #4b8170;
+  --color-outline-variant: #81b8a6;
+  --color-secondary: #7b5400;
+  --color-on-secondary: #fff1df;
+  --color-secondary-container: #ffc96f;
+  --color-on-secondary-container: #614100;
+  --color-secondary-dim: #6b4900;
+  --color-tertiary: #b7004d;
+  --color-on-tertiary: #ffeff0;
+  --color-tertiary-container: #ff8fa7;
+  --color-on-tertiary-container: #670028;
+
+  --font-headline: "Plus Jakarta Sans", sans-serif;
+  --font-body: "Plus Jakarta Sans", sans-serif;
+  --font-label: "Plus Jakarta Sans", sans-serif;
+}
+
+body {
+  font-family: var(--font-body);
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
